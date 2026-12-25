@@ -155,9 +155,9 @@ dependencies = [
 
 [[package]]
 name = "heapless"
-version = "0.9.3"
+version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "25ba4bd83f9415b58b4ed8dc5714c76e626a105be4646c02630ad730ad3b5aa4"
+checksum = "411fdef4df93751117bd9ef8caa0e7f99c65dafec5bd84313eb8e2fdd75e32f2"
 dependencies = [
  "hash32",
  "stable_deref_trait",
@@ -248,7 +248,8 @@ name = "maaty"
 version = "0.1.0"
 dependencies = [
  "linked_list_allocator",
- "plans 0.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "plans 0.1.0",
+ "wuu 0.2.0",
 ]
 
 [[package]]
@@ -338,6 +339,8 @@ checksum = "73c53b65bbadd653c9d125e745d2659a3a060539b17d96ab1c59f9f5bfdacce5"
 [[package]]
 name = "plans"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8365d4da9ca435a1411a139c67c39a6a7e714d427263d8016b398c7136208351"
 dependencies = [
  "blake3",
  "heapless",
@@ -346,9 +349,7 @@ dependencies = [
 
 [[package]]
 name = "plans"
-version = "0.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8365d4da9ca435a1411a139c67c39a6a7e714d427263d8016b398c7136208351"
+version = "0.1.1"
 dependencies = [
  "blake3",
  "heapless",
@@ -374,7 +375,7 @@ dependencies = [
  "limine",
  "linked_list_allocator",
  "os-terminal",
- "wuu",
+ "wuu 0.2.0",
  "x86_64",
  "xmas-elf",
 ]
@@ -627,6 +628,18 @@ checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
 [[package]]
 name = "wuu"
 version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "994961793a04a375aa8e3d3b712dc3f9789020dbc9b87e5ecacbdba479c48ee7"
+dependencies = [
+ "noun 0.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "os-terminal",
+ "spin 0.12.3",
+ "unicode-width",
+]
+
+[[package]]
+name = "wuu"
+version = "0.3.0"
 dependencies = [
  "crossterm",
  "noun 0.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
