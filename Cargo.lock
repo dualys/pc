@@ -639,7 +639,7 @@ dependencies = [
 
 [[package]]
 name = "wuu"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "crossterm",
  "noun 0.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
